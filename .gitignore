@@ -1,0 +1,13 @@
+.terraform.lock.hcl
+.terraform
+C:\terraform\terraform.exe
+terraform.tfstate
+variable.tf
+terraform.tfstate
+.backup
+*.tfvars    
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
